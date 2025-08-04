@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Table with All Features</title>
+    <style>
+        table {
+            width: 80%;
+            margin: auto;
+            border-collapse: separate;
+            border-spacing: 5px; /* Works like cellspacing */
+            border: 2px solid #333;
+        }
+
+        caption {
+            caption-side: top;
+            font-size: 20px;
+            font-weight: bold;
+            margin: 10px;
+        }
+
+        th, td {
+            border: 1px solid #666;
+            padding: 10px; /* Acts like cellpadding */
+            text-align: center;
+            background-color: #f9f9f9;
+        }
+
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #e9f5e9;
+        }
+
+        tr:hover {
+            background-color: #d0f0d0;
+        }
+    </style>
+</head>
+<body>
+
+<table>
+    <caption>Class Timetable</caption>
+    <tr>
+        <th>Day</th>
+        <th>Period 1</th>
+        <th>Period 2</th>
+        <th colspan="2">Period 3</th>
+    </tr>
+
+    <tr>
+        <td rowspan="2">Monday</td>
+        <td>Math</td>
+        <td>Science</td>
+        <td>English</td>
+        <td>Computer</td>
+    </tr>
+
+    <tr>
+        <td colspan="2">Activity</td>
+        <td colspan="2">Sports</td>
+    </tr>
+
+    <tr>
+        <td>Tuesday</td>
+        <td>History</td>
+        <td>Geography</td>
+        <td colspan="2">Library</td>
+    </tr>
+</table>
+
+</body>
+</html>
